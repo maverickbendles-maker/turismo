@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caribe Nicaragüense - Tour Operadora | Descubre el Paraíso</title>
+    <meta name="description" content="Tour operadora especializada en la Costa Caribe de Nicaragua. Vive experiencias únicas en playas paradisíacas, selvas tropicales y comunidades indígenas.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Lato:wght@300;400;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+     <link rel="stylesheet" href="/src/asset/animacion.css">
+   
+</head>
+<body>
+    <div class="aquatic-animation" id="aquatic-animation"></div>
+
+    <header id="header">
+        <nav>
+            <a href="#home" class="logo"><i class="fas fa-umbrella-beach"></i> Caribe<span>Nic</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#destinations">Destinos</a></li>
+                <li><a href="#packages">Paquetes</a></li>
+                <li><a href="#hotels">Hoteles</a></li>
+                <li><a href="#gallery">Galería</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+
+    <section id="home">
+        <div class="particles" id="particles"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Descubre el Paraíso Caribe de Nicaragua</h1>
+                <p>Vive la aventura, cultura y naturaleza del Caribe Norte y Sur</p>
+                <div class="hero-buttons">
+                    <a href="#destinations" class="btn">Explorar destinos</a>
+                    <a href="#contact" class="btn btn-secondary">Reserva tu viaje</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+  
+    <section id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>¿Quiénes somos?</h2>
+                    <p>Somos la principal tour operadora especializada en la Costa Caribe de Nicaragua, comprometida con el turismo sostenible y la promoción de experiencias auténticas que conectan a los visitantes con la riqueza cultural y natural de esta fascinante región.</p>
+                    
+                    <div class="about-cards">
+                        <div class="card">
+                            <i class="fas fa-bullseye"></i>
+                            <h3>Misión</h3>
+                            <p>Promover el turismo responsable en la Costa Caribe, conectando visitantes con la cultura, naturaleza y hospitalidad local.</p>
+                        </div>
+                        <div class="card">
+                            <i class="fas fa-eye"></i>
+                            <h3>Visión</h3>
+                            <p>Ser la principal puerta de entrada al Caribe Nicaragüense, ofreciendo experiencias seguras, auténticas y memorables.</p>
+                        </div>
+                        <div class="card">
+                            <i class="fas fa-heart"></i>
+                            <h3>Valores</h3>
+                            <p>Sostenibilidad, respeto cultural, inclusión y seguridad para nuestros visitantes y comunidades locales.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Equipo de CaribeNic">
+                </div>
+            </div>
+        </div>
+        <div class="section-divider"></div>
+    </section>
+
+  
+    <section id="destinations">
+        <div class="container">
+            <h2>Destinos Turísticos</h2>
+            <div class="destinations-tabs">
+                <button class="tab-btn active" data-tab="sur">Caribe Sur</button>
+                <button class="tab-btn" data-tab="norte">Caribe Norte</button>
+                <button class="tab-btn" data-tab="experiencias">Experiencias Únicas</button>
+            </div>
+            
+            <div class="tab-content active" id="sur-content">
+                <div class="destinations-grid">
+                    <div class="destination-card">
+                        <div class="destination-img">
+                            <img src="/src/img/blufield.jpg" alt="Bluefields">
+                            <div class="destination-overlay">
+                                <p>Capital cultural del Caribe Sur</p>
+                            </div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Bluefields</h3>
+                            <p>Descubre la vibrante cultura garífuna y creole, y disfruta de la exquisita gastronomía marina.</p>
+                            <ul class="destination-features">
+                                <li><i class="fas fa-check"></i> Música y danzas tradicionales</li>
+                                <li><i class="fas fa-check"></i> Gastronomía caribeña única</li>
+                                <li><i class="fas fa-check"></i> Festivales culturales</li>
+                            </ul>
+                            <a href="#contact" class="btn">Reservar tour</a>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card">
+                        <div class="destination-img">
+                            <img src="/src/img/MUELLE-CORN.webp" alt="Corn Island">
+                            <div class="destination-overlay">
+                                <p>Paraíso de playas y buceo</p>
+                            </div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Corn Island</h3>
+                            <p>Playas paradisíacas, aguas turquesas y excelentes oportunidades para buceo y snorkeling.</p>
+                            <ul class="destination-features">
+                                <li><i class="fas fa-check"></i> Buceo en arrecifes coralinos</li>
+                                <li><i class="fas fa-check"></i> Playas de arena blanca</li>
+                                <li><i class="fas fa-check"></i> Deliciosa comida de mar</li>
+                            </ul>
+                            <a href="#contact" class="btn">Reservar tour</a>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card">
+                        <div class="destination-img">
+                            <img src="/src/img/pearl-lagoon-Laguna-de-perlas.jpg" alt="Laguna de Perlas">
+                            <div class="destination-overlay">
+                                <p>Naturaleza y cultura miskita</p>
+                            </div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Laguna de Perlas</h3>
+                            <p>Paseo por comunidades miskitas y experiencias de pesca artesanal en un entorno natural único.</p>
+                            <ul class="destination-features">
+                                <li><i class="fas fa-check"></i> Comunidades miskitas</li>
+                                <li><i class="fas fa-check"></i> Pesca artesanal</li>
+                                <li><i class="fas fa-check"></i> Naturaleza virgen</li>
+                            </ul>
+                            <a href="#contact" class="btn">Reservar tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="norte-content">
+                <div class="destinations-grid">
+                    <div class="destination-card">
+                        <div class="destination-img">
+                            <img src="/src/img/puerto cabeza.jpg" alt="Bilwi">
+                            <div class="destination-overlay">
+                                <p>Capital cultural miskita</p>
+                            </div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Bilwi (Puerto Cabezas)</h3>
+                            <p>Capital cultural miskita, con vibrantes festivales, artesanías tradicionales y rica historia.</p>
+                            <ul class="destination-features">
+                                <li><i class="fas fa-check"></i> Festivales culturales</li>
+                                <li><i class="fas fa-check"></i> Artesanías tradicionales</li>
+                                <li><i class="fas fa-check"></i> Gastronomía local</li>
+                            </ul>
+                            <a href="#contact" class="btn">Reservar tour</a>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card">
+                        <div class="destination-img">
+                            <img src="/src/img/449 Cayos Miskitos-San Andrés and Providencia moist forests - Luis Barreto.avif" alt="Cayos Miskitos">
+                            <div class="destination-overlay">
+                                <p>Santuario marino</p>
+                            </div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Cayos Miskitos</h3>
+                            <p>Biodiversidad marina excepcional, avistamiento de tortugas y paisajes submarinos impresionantes.</p>
+                            <ul class="destination-features">
+                                <li><i class="fas fa-check"></i> Avistamiento de tortugas</li>
+                                <li><i class="fas fa-check"></i> Buceo y snorkeling</li>
+                                <li><i class="fas fa-check"></i> Biodiversidad marina</li>
+                            </ul>
+                            <a href="#contact" class="btn">Reservar tour</a>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card">
+                        <div class="destination-img">
+                            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" alt="Prinzapolka">
+                            <div class="destination-overlay">
+                                <p>Aventura en la selva</p>
+                            </div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Prinzapolka</h3>
+                            <p>Selva tropical y turismo de aventura en uno de los entornos naturales más prístinos del Caribe.</p>
+                            <ul class="destination-features">
+                                <li><i class="fas fa-check"></i> Selva tropical</li>
+                                <li><i class="fas fa-check"></i> Turismo de aventura</li>
+                                <li><i class="fas fa-check"></i> Senderismo ecológico</li>
+                            </ul>
+                            <a href="#contact" class="btn">Reservar tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="experiencias-content">
+                <div class="destinations-grid">
+                    <div class="destination-card">
+                        <div class="destination-img">
+                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Buceo">
+                            <div class="destination-overlay">
+                                <p>Explora el mundo submarino</p>
+                            </div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Buceo en Arrecifes</h3>
+                            <p>Sumérgete en las cristalinas aguas del Caribe y descubre la increíble biodiversidad de los arrecifes coralinos.</p>
+                            <ul class="destination-features">
+                                <li><i class="fas fa-check"></i> Arrecifes vírgenes</li>
+                                <li><i class="fas fa-check"></i> Vida marina diversa</li>
+                                <li><i class="fas fa-check"></i> Instructores certificados</li>
+                            </ul>
+                            <a href="#contact" class="btn">Reservar experiencia</a>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card">
+                        <div class="destination-img">
+                            <img src="/src/img/cultural.png" alt="Cultura">
+                            <div class="destination-overlay">
+                                <p>Inmersión cultural</p>
+                            </div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Inmersión Cultural</h3>
+                            <p>Vive de cerca las tradiciones de las comunidades garífunas y miskitas, participa en sus rituales y conoce su forma de vida.</p>
+                            <ul class="destination-features">
+                                <li><i class="fas fa-check"></i> Danzas tradicionales</li>
+                                <li><i class="fas fa-check"></i> Gastronomía auténtica</li>
+                                <li><i class="fas fa-check"></i> Artesanías locales</li>
+                            </ul>
+                            <a href="#contact" class="btn">Reservar experiencia</a>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card">
+                        <div class="destination-img">
+                            <img src="/src/img/eco.jpg" alt="Ecoturismo">
+                            <div class="destination-overlay">
+                                <p>Conecta con la naturaleza</p>
+                            </div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Ecoturismo y Aventura</h3>
+                            <p>Explora la selva tropical, navega por ríos serpenteantes y descubre la flora y fauna única del Caribe nicaragüense.</p>
+                            <ul class="destination-features">
+                                <li><i class="fas fa-check"></i> Senderismo ecológico</li>
+                                <li><i class="fas fa-check"></i> Avistamiento de aves</li>
+                                <li><i class="fas fa-check"></i> Kayak en manglares</li>
+                            </ul>
+                            <a href="#contact" class="btn">Reservar experiencia</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section id="packages">
+        <div class="container">
+            <h2>Paquetes Turísticos</h2>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-badge">Más Popular</div>
+                    <div class="package-img">
+                        <img src="/src/img/aventura.jpg" alt="Aventura Caribeña">
+                    </div>
+                    <div class="package-info">
+                        <h3>Aventura Caribeña 3D/2N</h3>
+                        <div class="package-price">Desde $250</div>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> Transporte terrestre y acuático</li>
+                            <li><i class="fas fa-check"></i> Guía turístico bilingüe</li>
+                            <li><i class="fas fa-check"></i> 2 noches de alojamiento</li>
+                            <li><i class="fas fa-check"></i> Desayunos y cenas incluidas</li>
+                            <li><i class="fas fa-check"></i> Tour por comunidades locales</li>
+                        </ul>
+                        <a href="#contact" class="btn">Reservar ahora</a>
+                    </div>
+                </div>
+                
+                <div class="package-card">
+                    <div class="package-badge">Recomendado</div>
+                    <div class="package-img">
+                        <img src="/src/img/Ruta de los Cayos.jpg" alt="Ruta de los Cayos">
+                    </div>
+                    <div class="package-info">
+                        <h3>Ruta de los Cayos y Cultura</h3>
+                        <div class="package-price">Desde $380</div>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> Transporte marítimo incluido</li>
+                            <li><i class="fas fa-check"></i> 3 noches en cabañas ecológicas</li>
+                            <li><i class="fas fa-check"></i> Todas las comidas incluidas</li>
+                            <li><i class="fas fa-check"></i> Snorkeling y equipo de buceo</li>
+                            <li><i class="fas fa-check"></i> Visita a comunidades miskitas</li>
+                        </ul>
+                        <a href="#contact" class="btn">Reservar ahora</a>
+                    </div>
+                </div>
+                
+                <div class="package-card">
+                    <div class="package-img">
+                        <img src="/src/img/Tour Ecológico.jpg" alt="Tour Ecológico">
+                    </div>
+                    <div class="package-info">
+                        <h3>Tour Ecológico Laguna de Perlas</h3>
+                        <div class="package-price">Desde $320</div>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> Transporte en lancha rápida</li>
+                            <li><i class="fas fa-check"></i> 2 noches en eco-lodge</li>
+                            <li><i class="fas fa-check"></i> Alimentación completa</li>
+                            <li><i class="fas fa-check"></i> Guía especializado en ecoturismo</li>
+                            <li><i class="fas fa-check"></i> Actividades de conservación</li>
+                        </ul>
+                        <a href="#contact" class="btn">Reservar ahora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="hotels">
+        <div class="container">
+            <h2>Alojamientos Recomendados</h2>
+            <div class="hotels-grid">
+                <div class="hotel-card">
+                    <div class="hotel-img">
+                        <img src="/src/img/Hotel Paradise Beach.jpg" alt="Hotel Paradise Beach">
+                    </div>
+                    <div class="hotel-info">
+                        <h3>Hotel Paradise Beach</h3>
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Ubicado en primera línea de playa en Corn Island, con acceso directo a la arena blanca y aguas turquesas.</p>
+                        <div class="hotel-price">Desde $120/noche</div>
+                        <ul class="hotel-features">
+                            <li><i class="fas fa-check"></i> Desayuno incluido</li>
+                            <li><i class="fas fa-check"></i> Piscina infinita</li>
+                            <li><i class="fas fa-check"></i> Wi-Fi gratuito</li>
+                        </ul>
+                        <button class="btn hotel-reserve" data-hotel="Hotel Paradise Beach">Reservar ahora</button>
+                    </div>
+                </div>
+                
+                <div class="hotel-card">
+                    <div class="hotel-img">
+                        <img src="/src/img/Eco-Lodge Miskito.jpg" alt="Eco-Lodge Miskito">
+                    </div>
+                    <div class="hotel-info">
+                        <h3>Eco-Lodge Miskito</h3>
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <p>Alojamiento sostenible en medio de la selva, perfecto para amantes de la naturaleza y el ecoturismo.</p>
+                        <div class="hotel-price">Desde $85/noche</div>
+                        <ul class="hotel-features">
+                            <li><i class="fas fa-check"></i> Cabañas ecológicas</li>
+                            <li><i class="fas fa-check"></i> Tours guiados incluidos</li>
+                            <li><i class="fas fa-check"></i> Alimentación orgánica</li>
+                        </ul>
+                        <button class="btn hotel-reserve" data-hotel="Eco-Lodge Miskito">Reservar ahora</button>
+                    </div>
+                </div>
+                
+                <div class="hotel-card">
+                    <div class="hotel-img">
+                        <img src="/src/img/Bluefields Bay Resort.jpg" alt="Bluefields Bay Resort">
+                    </div>
+                    <div class="hotel-info">
+                        <h3>Bluefields Bay Resort</h3>
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>Lujo y comodidad en el corazón de Bluefields, con vistas espectaculares a la bahía y servicio de primera.</p>
+                        <div class="hotel-price">Desde $180/noche</div>
+                        <ul class="hotel-features">
+                            <li><i class="fas fa-check"></i> Spa y bienestar</li>
+                            <li><i class="fas fa-check"></i> Restaurante gourmet</li>
+                            <li><i class="fas fa-check"></i> Traslados incluidos</li>
+                        </ul>
+                        <button class="btn hotel-reserve" data-hotel="Bluefields Bay Resort">Reservar ahora</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <div class="container">
+            <h2>Galería Multimedia</h2>
+            <div class="gallery-container">
+                <div class="gallery-slider">
+                    <div class="gallery-slide active">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1473&q=80" alt="Playas del Caribe">
+                        <div class="slide-caption">
+                            <h3>Playas Paradisíacas</h3>
+                            <p>Arenas blancas y aguas turquesas en Corn Island</p>
+                        </div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="/src/img/corn_island.jpg" alt="Corn Island">
+                        <div class="slide-caption">
+                            <h3>Buceo en Arrecifes</h3>
+                            <p>Descubre la increíble vida marina del Caribe</p>
+                        </div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="/src/img/laguna_de_perlas.jpg" alt="Laguna de Perlas">
+                        <div class="slide-caption">
+                            <h3>Cultura Viva</h3>
+                            <p>Comunidades miskitas y sus tradiciones ancestrales</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-controls">
+                    <button class="gallery-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="gallery-btn next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="gallery-dots">
+                    <button class="gallery-dot active" data-slide="0"></button>
+                    <button class="gallery-dot" data-slide="1"></button>
+                    <button class="gallery-dot" data-slide="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="blog">
+        <div class="container">
+            <h2>Blog y Noticias</h2>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="/src/img/Cultura Afrodescendiente y Miskita.jpeg" alt="Cultura Garífuna">
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-date">15 Mayo, 2023</div>
+                        <h3>Cultura Afrodescendiente y Miskita</h3>
+                        <p class="blog-excerpt">Descubre la riqueza cultural de las comunidades garífunas y miskitas, sus tradiciones, música y formas de vida en la Costa Caribe de Nicaragua.</p>
+                        <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="/src/img/Gastronomía Caribeña Rondón y Pan de Coco.webp" alt="Gastronomía Caribeña">
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-date">22 Abril, 2023</div>
+                        <h3>Gastronomía Caribeña: Rondón y Pan de Coco</h3>
+                        <p class="blog-excerpt">Explora los sabores únicos del Caribe nicaragüense, desde el tradicional rondón hasta el delicioso pan de coco y otros platillos típicos.</p>
+                        <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="/src/img/Fiestas Tradicionales Palo de Mayo.webp" alt="Festival Palo de Mayo">
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-date">10 Abril, 2023</div>
+                        <h3>Fiestas Tradicionales: Palo de Mayo</h3>
+                        <p class="blog-excerpt">Sumérgete en la celebración del Palo de Mayo, una festividad llena de color, música y danza que representa la herencia africana en el Caribe.</p>
+                        <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Contacto</h2>
+                    <p>¿Listo para vivir la aventura caribeña? Contáctanos para planificar tu viaje inolvidable por la Costa Caribe de Nicaragua.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Bluefields, Caribe Sur, Nicaragua</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <p>+505 1234 5678</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>info@caribenic.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="reservation-form">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Número de WhatsApp</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Fecha del viaje</label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="people">Número de personas</label>
+                            <input type="number" id="people" class="form-control" min="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje adicional</label>
+                            <textarea id="message" class="form-control"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Enviar reserva</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div id="map"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>CaribeNic</h3>
+                <p>Tu puerta de entrada al paraíso caribeño de Nicaragua. Experiencias auténticas, sostenibles e inolvidables.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Enlaces rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#destinations">Destinos</a></li>
+                    <li><a href="#packages">Paquetes</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Destinos</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Bluefields</a></li>
+                    <li><a href="#">Corn Island</a></li>
+                    <li><a href="#">Laguna de Perlas</a></li>
+                    <li><a href="#">Bilwi</a></li>
+                    <li><a href="#">Cayos Miskitos</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Legal</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Política de privacidad</a></li>
+                    <li><a href="#">Términos y condiciones</a></li>
+                    <li><a href="#">Política de cancelación</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>Costa Caribe de Nicaragua — Donde la tierra y el mar cuentan historias.</p>
+            <p>&copy; 2025 CaribeNic. Todos los derechos reservados.</p>
+            <p>Desarrollado por Ingeniero Jermeine Bendles</p>
+        </div>
+    </footer>
+
+  
+    <div class="modal" id="hotelModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2>Reservar Hotel</h2>
+            <form id="hotel-reservation-form">
+                <div class="form-group">
+                    <label for="hotel-name">Hotel seleccionado</label>
+                    <input type="text" id="hotel-name" class="form-control" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="checkin">Fecha de entrada</label>
+                    <input type="date" id="checkin" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="checkout">Fecha de salida</label>
+                    <input type="date" id="checkout" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Número de huéspedes</label>
+                    <input type="number" id="guests" class="form-control" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="rooms">Número de habitaciones</label>
+                    <input type="number" id="rooms" class="form-control" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="special-requests">Solicitudes especiales</label>
+                    <textarea id="special-requests" class="form-control"></textarea>
+                </div>
+                <button type="submit" class="btn">Confirmar reserva</button>
+            </form>
+        </div>
+    </div>
+
+   
+    <div class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-comments"></i>
+    </div>
+    
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <h3>Asistente Virtual</h3>
+            <button class="chatbot-close" id="chatbotClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="message bot-message">
+                ¡Hola! Soy tu asistente virtual de CaribeNic. ¿En qué puedo ayudarte hoy?
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Escribe tu mensaje...">
+            <button id="chatbotSend"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/src/contradolres/script.js"></script>
+    <script src="/src/contradolres/animacion.js"></script>
+</body>
+</html>
